@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+.venv*/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Models and local runtime / biometric data
+.insightface/
+data/captures/*
+!data/captures/.gitkeep
+data/faces/*
+!data/faces/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+data/dashboard/*
+!data/dashboard/.gitkeep
+!data/dashboard/events/
+data/dashboard/events/*
+!data/dashboard/events/.gitkeep
+
+# OS/editor
+.vscode/
+.DS_Store
+Thumbs.db
